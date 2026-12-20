@@ -1,3 +1,11 @@
+# Ignore everything at the top level except the listed project folders
+/*
+!/.gitignore
+!/README.md
+!/01-llm-chat/
+!/02-rag-pdf/
+
+# Never commit these, in any project
 .env
 .venv/
 __pycache__/
