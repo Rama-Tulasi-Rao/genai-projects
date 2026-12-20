@@ -19,7 +19,17 @@ A chat app built on an OpenAI-compatible LLM API (Groq, `openai/gpt-oss-120b`), 
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env   # then add your API key
+```
+
+Then create a `.env` file in this folder:
+
+```
+BASE_URL=https://api.groq.com/openai/v1
+API_KEY=your-key-here
+MODEL=openai/gpt-oss-120b
+SYSTEM_PROMPT=You are a helpful, concise assistant.
+PRICE_IN_PER_M=0
+PRICE_OUT_PER_M=0
 ```
 
 Terminal version:
